@@ -1,0 +1,116 @@
+
+/* navbar */
+.left-nav i{
+color: #CBFE1C;
+}
+.left-nav a{
+color: #CBFE1C;
+}
+.home-nav {
+    color: #CBFE1C;
+}
+.navbar-nav .nav-item a {
+    color: white;
+}
+
+.navbar-nav .nav-item a:hover {
+    color: #CBFE1C;
+}
+
+.right-nav button {
+    background-color: #CBFE1C;
+}
+.right-nav i {
+    color: white;
+}
+.right-nav i:hover {
+color: #CBFE1C;
+cursor: pointer;
+}
+
+#header {
+    background-image: url(../img/hero-bg.jpg);
+    height: min-100vh;
+    background-size: cover;
+    background-attachment:scroll;
+    
+}
+.gaming-title {
+    color: #CBFE1C;
+}
+
+.btn-custom-primary {
+    background-color: #ccff00;
+    color: #000000;
+    border: none;
+    border-radius: 8px;
+}
+.btn-custom-outline {
+    background-color: transparent;
+    color: #ccff00;
+    border: 2px solid #ccff00;
+    border-radius: 8px;
+}
+.img-right {
+    border: 3px solid #ccff00;
+    border-radius: 20px;
+}
+
+/* ..... */
+
+#our-game {
+    background-color: #0B0E13;
+}
+.our-g {
+    color: #ccff00;
+    font-weight: bold;
+}
+#carouselExampleIndicators button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    
+}
+/* ............ */
+#what-we-do {
+    background-color: #0B0E13; 
+    padding: 50 0px;
+}
+.what-we-do-span::before {
+    content: "";
+    display: inline-block;
+    width: 50px;
+    height: 2px;
+    background-color: #ccff00;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+.what-we-do-span::after {
+    content: "";
+    display: inline-block;
+    width: 50px;
+    height: 2px;
+    background-color: #ccff00;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.what-we-do-span {
+    color: #ccff00;
+    letter-spacing: 3px;
+}
+.interactive {
+    color: #ccff00;
+}
+
+.our-team-span {
+    color: #ccff00;
+}
+
+.img-best-team img {
+    filter: grayscale(100%);
+    transition: 0.5;
+}
+.img-best-team img:hover {
+    filter: grayscale(0%);
+}
